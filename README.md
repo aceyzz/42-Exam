@@ -1,3 +1,5 @@
+<img src="assets/banner.svg" alt="42 Exam banner" style="width: 100%">
+
 ## Exam Common Core
 
 EXAM RANK          |  GRADE		|
@@ -9,4 +11,4 @@ EXAM RANK          |  GRADE		|
 |[RANK 06](https://github.com/aceyzz/42-Exam/tree/master/exam_rank_06)  |  **100/100** |
 
 
-More info at [42-exams](https://github.com/pasqualerossi/42-Exams) thanks to [Pasquale Rossi](https://github.com/pasqualerossi)
+~~More info at [42-exams](https://github.com/pasqualerossi/42-Exams) thanks to [Pasquale Rossi](https://github.com/pasqualerossi)~~ **RIP**
